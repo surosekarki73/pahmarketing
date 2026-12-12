@@ -1,0 +1,231 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 7400,
+      "title": "Homepage (/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "home"
+    },
+    "Services.dc.html": {
+      "expand": "fill",
+      "h": 4900,
+      "title": "Services (/services/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "services"
+    },
+    "SEO.dc.html": {
+      "expand": "fill",
+      "h": 5200,
+      "title": "SEO (/services/seo/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "seo"
+    },
+    "LocalSEO.dc.html": {
+      "expand": "fill",
+      "h": 5200,
+      "title": "Local SEO (/services/local-seo/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "local-seo"
+    },
+    "PPC.dc.html": {
+      "expand": "fill",
+      "h": 5200,
+      "title": "PPC (/services/ppc/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "ppc"
+    },
+    "WebDesign.dc.html": {
+      "expand": "fill",
+      "h": 5200,
+      "title": "Website Design (/services/web-design/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "web-design"
+    },
+    "SocialMedia.dc.html": {
+      "expand": "fill",
+      "h": 5200,
+      "title": "Social Media Marketing (/services/social-media-marketing/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "social-media"
+    },
+    "ThankYou.dc.html": {
+      "expand": "fill",
+      "h": 1300,
+      "title": "Thank You (/thank-you/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "thank-you"
+    },
+    "ContactUs.dc.html": {
+      "expand": "fill",
+      "h": 3000,
+      "title": "Contact (/contact/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "contact"
+    },
+    "AboutUs.dc.html": {
+      "expand": "fill",
+      "h": 3600,
+      "title": "About Us (/about-us/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "about"
+    },
+    "Pricing.dc.html": {
+      "expand": "fill",
+      "h": 3200,
+      "title": "Pricing (/pricing/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "pricing"
+    },
+    "Portfolio.dc.html": {
+      "expand": "fill",
+      "h": 2400,
+      "title": "Portfolio (/portfolio/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "portfolio"
+    },
+    "PortfolioItem.dc.html": {
+      "expand": "fill",
+      "h": 4200,
+      "title": "Case Study Template (/portfolio/project-name/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "case-study"
+    },
+    "Blog.dc.html": {
+      "expand": "fill",
+      "h": 2600,
+      "title": "Blog (/blog/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "blog"
+    },
+    "BlogSeoCost.dc.html": {
+      "expand": "fill",
+      "h": 9000,
+      "title": "Blog post: SEO Cost (/blog/seo-cost/)",
+      "w": 1360,
+      "x": 0,
+      "y": 0,
+      "page": "blog-seo-cost"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-28T09:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas",
+    "page": "home"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Services.dc.html",
+    "SEO.dc.html",
+    "LocalSEO.dc.html",
+    "PPC.dc.html",
+    "WebDesign.dc.html",
+    "SocialMedia.dc.html",
+    "ThankYou.dc.html",
+    "ContactUs.dc.html",
+    "AboutUs.dc.html",
+    "Pricing.dc.html",
+    "Portfolio.dc.html",
+    "PortfolioItem.dc.html",
+    "Blog.dc.html",
+    "BlogSeoCost.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "name": "Home"
+    },
+    {
+      "id": "services",
+      "name": "Services"
+    },
+    {
+      "id": "seo",
+      "name": "SEO"
+    },
+    {
+      "id": "local-seo",
+      "name": "Local SEO"
+    },
+    {
+      "id": "ppc",
+      "name": "PPC"
+    },
+    {
+      "id": "web-design",
+      "name": "Website Design"
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media Marketing"
+    },
+    {
+      "id": "thank-you",
+      "name": "Thank You"
+    },
+    {
+      "id": "contact",
+      "name": "Contact"
+    },
+    {
+      "id": "about",
+      "name": "About Us"
+    },
+    {
+      "id": "pricing",
+      "name": "Pricing"
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio"
+    },
+    {
+      "id": "case-study",
+      "name": "Case Study Template"
+    },
+    {
+      "id": "blog",
+      "name": "Blog"
+    },
+    {
+      "id": "blog-seo-cost",
+      "name": "Blog Post: SEO Cost"
+    }
+  ],
+  "title": "PAH Marketing Website"
+}
